@@ -1,0 +1,56 @@
+.Blog_Wrapper {
+    transition: 1s ease all;
+    min-height: 650px;
+    height: auto;
+    width: 100%;
+    justify-content: start;
+}
+
+.Blog_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: auto;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.Blog_Zagolovok label {
+    font-weight: 300;
+    margin-top: 30px;
+}
+
+.Blog_Zagolovok input {
+    width: 400px;
+}
+
+.Blog_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.Blog_Block {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    width: 100%;
+    height: auto;
+    padding-bottom: 50px;
+}
+
+.Blog_Block_1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80vw;
+    height: 170px;
+    background-color: #B0D9C7;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+
+.Blog_Block_1 h2 {
+    font-weight: 300;
+}

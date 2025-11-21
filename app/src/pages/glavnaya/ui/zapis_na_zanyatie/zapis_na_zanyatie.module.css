@@ -1,0 +1,79 @@
+.Zapis_Na_Zanyatie_Wrapper {
+    margin-top: 175px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease all;
+}
+
+.Zapis_Na_Zanyatie_Block {
+    margin-left: 130px;
+    width: 560px;
+    height: 560px;
+    transition: 1s ease all;
+}
+
+.Zapis_Na_Zanyatie_Block h1 {
+    margin-bottom: 35px;
+    width: 416px;
+    font-weight: 300;
+    font-size: 48px;
+    transition: 1s ease all;
+}
+
+.Zapis_Na_Zanyatie_Block p {
+    margin-bottom: 75px;
+    width: 340px;
+    font-size: 24px;
+    transition: 1s ease all;
+}
+
+.Zapis_Na_Zanyatie_Block button {
+    border-radius: 10px;
+    border: none;
+    background: #FFDF77;
+    width: 340px;
+    height: 85px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+
+.Zapis_Na_Zanyatie_Block button:hover {
+    scale: 1.02;
+}
+
+@media (max-width: 1800px) {
+    .Zapis_Na_Zanyatie_Wrapper img {
+        transition: 1s ease all;
+        width: 800px;
+    }
+    .Zapis_Na_Zanyatie_Block {
+        margin-left: 50px;
+        width: auto;
+    }
+}
+
+@media (max-width: 1300px) {
+    .Zapis_Na_Zanyatie_Wrapper img {
+        display: none;
+    }
+    .Zapis_Na_Zanyatie_Block {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .Zapis_Na_Zanyatie_Block h1 {
+        text-align: center;
+    }
+    .Zapis_Na_Zanyatie_Block h2 {
+        width: 416px;
+        text-align: center;
+    }
+    .Zapis_Na_Zanyatie_Block p {
+        width: 340px;
+        text-align: center;
+    }
+}

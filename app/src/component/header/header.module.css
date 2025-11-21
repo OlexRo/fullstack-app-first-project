@@ -1,0 +1,41 @@
+.Header_Wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    transition: 1s ease all;
+    background: #DBEEEC;
+}
+
+.Header_Wrapper nav {
+    width: 280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 1s ease all;
+}
+
+.Header_Wrapper nav a:hover{
+    border-bottom: 3px solid #FDD247;
+}
+
+.Header_Wrapper button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+
+.Header_Wrapper button:hover {
+    scale: 1.05;
+}
+
+@media (max-width: 800px) {
+    .Header_Wrapper nav {
+        width: 220px;
+    }
+}
+

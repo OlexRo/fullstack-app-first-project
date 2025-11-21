@@ -1,0 +1,65 @@
+.Lk_Wrapper {
+    height: 700px;
+    width: 100%;
+    transition: 1s ease all;
+}
+
+.Lk_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: 100px;
+}
+
+.Lk_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.Lk_Block {
+    width: 80%;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    transition: 1s ease all;
+}
+
+.Lk_Block_1 {
+    width: 600px;
+    transition: 1s ease all;
+}
+
+.Lk_Block_1_1 {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 1s ease all;
+}
+
+.Lk_Block button {
+    border-radius: 10px;
+    border: none;
+    background: #FFDF77;
+    width: 150px;
+    height: 30px;
+    margin: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+
+.Lk_Block button:hover {
+    scale: 1.02;
+}
+
+.Lk_Block input {
+    width: 300px;
+    height: 30px;
+    border: solid 2px #FDD248;
+    border-radius: 10px;
+    transition: 1s ease all;
+}

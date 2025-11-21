@@ -1,0 +1,113 @@
+.Raspisanie_Wrapper {
+    min-height: 600px;
+    height: auto;
+    width: 100%;
+    transition: 1s ease all;
+    margin-bottom: 40px;
+}
+
+.Raspisanie_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: 150px;
+}
+
+.Raspisanie_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.Raspisanie_Block {
+    width: 84%;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: self-start;
+    transition: 1s ease all;
+}
+
+.Raspisanie_Block_1 {
+    width: 270px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    transition: 1s ease all;
+}
+
+.Raspisanie_Block_1 input {
+    width: 270px;
+    height: 30px;
+    margin: 0;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    border: solid 2px #FDD248;
+    border-radius: 10px;
+    transition: 1s ease all;
+}
+
+.Raspisanie_Block_1 label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Raspisanie_Block_2 {
+    width: 200px;
+    height: 115px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    transition: 1s ease all;
+}
+
+.Raspisanie_Block_2 button {
+    border-radius: 10px;
+    border: none;
+    background: #FFDF77;
+    width: 200px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+
+.Raspisanie_Block_2 button:hover {
+    scale: 1.02;
+}
+
+.Raspisanie_Block2 {
+    width: 81%;
+    min-height: 400px;
+    height: auto;
+}
+
+.Raspisanie_Block3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-top: 1px solid rgb(124, 124, 124);
+    border-bottom: 1px solid rgb(124, 124, 124);
+    margin: 20px 0 0 0;
+}
+
+.Raspisanie_Block3 p {
+    margin: 20px;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Raspisanie_Block3 button {
+    border-radius: 10px;
+    border: none;
+    background: #FFDF77;
+    width: 200px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 1s ease all;
+}

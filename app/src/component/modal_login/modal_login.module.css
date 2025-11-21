@@ -1,0 +1,59 @@
+.Modal_Login_Wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 1s ease all;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 30px;
+    font-weight: 500;
+    transition: 1s ease all;
+}
+
+input {
+    border: 2px solid #18898D;
+    border-radius: 10px;
+    padding: 5px;
+    width: 220px;
+    margin: 10px;
+    outline: none;
+    transition: 1s ease all;
+}
+
+.Modal_Login_Wrapper_Button {
+    width: 180px;
+    height: 30px;
+    margin: 10px;
+    border: none;
+    color: white;
+    font-weight: 500;
+    background: #18898D;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+
+.Modal_Login_Wrapper_Button:hover {
+    scale: 1.05;
+}
+
+.Button_Glaz {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background: none;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transform: translate(90px, 22px);
+}
+
+.Button_Glaz img {
+    width: 20px;
+    height: 20px;
+}

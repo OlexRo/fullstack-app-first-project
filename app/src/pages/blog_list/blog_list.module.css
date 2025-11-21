@@ -1,0 +1,34 @@
+.Blog_List_Wrapper {
+    transition: 1s ease all;
+    min-height: 650px;
+    height: auto;
+    width: 100%;
+    justify-content: start;
+}
+
+.Blog_List_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: auto;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.Blog_List_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.Blog_List_Statya {
+    display: flex;
+    align-items: center;
+    width: 80%;
+    background-color: #B0D9C7;
+    border-radius: 30px;
+}
+
+.Blog_List_Statya p {
+    margin: 70px;
+}

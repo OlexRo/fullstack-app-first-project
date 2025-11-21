@@ -1,0 +1,73 @@
+.O_Nas_Wrapper {
+    transition: 1s ease all;
+    height: 650px;
+    width: 100%;
+}
+
+.O_Nas_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    margin-top: 50px;
+    height: 100px;
+    z-index: 1;
+}
+
+.O_Nas_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.O_Nas_Block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 65%;
+    height: 550px;
+    transition: 1s ease all;
+}
+
+.O_Nas_Block img {
+    height: 500px;
+}
+
+.O_Nas_Block_1 {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 300px;
+    width: 500px;
+}
+
+.O_Nas_Block_1 h2 {
+    font-weight: 300;
+}
+
+@media(max-width: 1400px) {
+    .O_Nas_Wrapper {
+        height: 650px;
+    }
+    .O_Nas_Zagolovok {
+        text-align: center;
+    }
+    .O_Nas_Block {
+        margin-top: -50px;
+        justify-content: center;
+    }
+    .O_Nas_Block img{
+        display: none;
+    }
+    .O_Nas_Block_1 h2 {
+        text-align: center;
+    }
+    .O_Nas_Block_1 {
+        text-align: center;
+    }
+}
+
+@media(max-width: 600px) {
+    .O_Nas_Zagolovok {
+        margin-top: 100px;
+    }
+}

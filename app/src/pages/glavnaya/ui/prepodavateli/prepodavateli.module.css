@@ -1,0 +1,63 @@
+.Prepodavateli_Wrapper {
+    margin-top: 150px;
+    transition: 1s ease all;
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.Prepodavateli_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: 100px;
+    margin-bottom: 50px;
+}
+
+.Prepodavateli_Zagolovok h1{
+    font-weight: 300;
+}
+
+.Prepodavateli_Blocki {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    transition: 1s ease all;
+    height: auto;
+    width: 80%;
+    margin-left: 10%;
+}
+
+.Prepodavateli_Block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 380px;
+    width: 280px;
+    transition: 1s ease all;
+}
+
+.Prepodavateli_Block img {
+    height: 250px;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+.Prepodavateli_Block p {
+    font-size: 16px;
+}
+
+.fio {
+    font-weight: 600;
+}
+
+@media (max-width: 1500px) {
+    .Prepodavateli_Blocki {
+        justify-content: center;
+    }
+}

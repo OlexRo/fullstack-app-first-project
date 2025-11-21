@@ -1,0 +1,50 @@
+.Zapis_Wrapper {
+    min-height: 600px;
+    height: auto;
+    width: 100%;
+    justify-content: flex-start;
+    transition: 1s ease all;
+    margin-bottom: 40px;
+}
+
+.Zapis_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: 150px;
+}
+
+.Zapis_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.Raspisanie_Block3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-top: 1px solid rgb(124, 124, 124);
+    border-bottom: 1px solid rgb(124, 124, 124);
+    margin: 20px 0 0 0;
+}
+
+.Raspisanie_Block3 p {
+    margin: 20px;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Raspisanie_Block3 button {
+    border-radius: 10px;
+    border: none;
+    background: #FFDF77;
+    width: 200px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+

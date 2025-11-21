@@ -1,0 +1,146 @@
+.Lk_User_Wrapper {
+    min-height: 650px;
+    height: auto;
+    width: 100%;
+    transition: 1s ease all;
+}
+
+.Lk_User_Zagolovok {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+    height: auto;
+}
+
+.Lk_User_Zagolovok h1 {
+    font-weight: 300;
+}
+
+.Lk_User_Zagolovok button {
+    border: none;
+    background: none;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.Lk_User_Block {
+    width: 80%;
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 1s ease all;
+}
+
+.Lk_User_Block_1 {
+    width: 600px;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+}
+
+.Lk_User_Dannie {
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    transition: 1s ease all;
+}
+
+.Lk_User_Block_2 {
+    width: 600px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 1s ease all;
+}
+
+.Lk_User_Block_1 button, .Lk_User_Block_2 button {
+    border-radius: 10px;
+    border: none;
+    background: #FFDF77;
+    width: 300px;
+    height: 70px;
+    font-size: 20px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: 1s ease all;
+}
+
+.Lk_User_Block_1 button:hover, .Lk_User_Block_2 button:hover {
+    scale: 1.02;
+}
+
+.zapis {
+    margin: 20px;
+    height: 70px;
+    width: 90%;
+    border-top: 1px solid rgb(124, 124, 124);
+    border-bottom: 1px solid rgb(124, 124, 124);
+    display: flex;
+    justify-content: space-around;
+}
+
+.zapis p {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zapis img {
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+}
+
+.zapis span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.scroll {
+    width: 100%;
+    height: 270px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: hsl(0 0% 50%);
+}
+
+@media(max-width: 1400px) {
+    .Lk_Admin_Block {
+        justify-content: space-around;
+    }
+    .Lk_User_Block img {
+        display: none;
+    }
+    .Lk_User_Block_1, .Lk_User_Block_2 {
+        align-items: center;
+        width: auto;
+    }
+}
+
+@media(max-width: 1000px) {
+    .Lk_User_Block {    
+        flex-direction: column;
+    }
+    .Lk_User_Block_1, .Lk_User_Block_2 {
+        margin: 30px;
+    }
+    .Lk_User_Wrapper {
+        min-height: 750px;
+        height: auto;
+        justify-content: flex-start;
+    }
+}

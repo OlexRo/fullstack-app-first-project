@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+/*общие стили*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Manrope", sans-serif;
+}
+
+/*Стили для документа */
+html, body {
+    overflow-x: hidden;
+    height: 100%;
+    width: 100%;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+main {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+button {
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
+}
